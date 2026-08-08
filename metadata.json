@@ -1,0 +1,6 @@
+{
+  "name": "Kanodia Sales & Service",
+  "description": "Authorized Tata Motors Commercial Vehicle Service Centre - Doorstep Fleet Service, Maintenance, and Diagnostics in Kanpur & Unnao.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
